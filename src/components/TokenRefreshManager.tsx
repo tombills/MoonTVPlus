@@ -75,7 +75,9 @@ export function TokenRefreshManager() {
               } else {
                 window.location.href = `/login?redirect=${encodeURIComponent(currentPath + window.location.search)}`;
               }
+              return false;
             }
+            return false;
           }
         } catch (error) {
           console.error('[Token] Refresh error:', error);
